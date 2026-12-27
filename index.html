@@ -1,813 +1,158 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Людмила Шестакова — Практикующий психолог, Гештальт-терапевт, семейный терапевт</title>
-
-  <!-- SEO Meta Tags -->
-  <meta name="description"
-    content="Людмила Шестакова — профессиональный психолог, гештальт-терапевт. Бережное пространство терапии в Ростове-на-Дону, Таганроге и онлайн.">
-  <meta name="keywords"
-    content="психолог, семейный терапевт, психолог ростов, практический психолог, арт-терапия, телесная терапия, детская психотерапия, кризисный психолог, Шестакова Людмила">
-  <meta name="author" content="Людмила Шестакова">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Людмила Шестакова — психолог в Ростове и Таганроге</title>
+  <meta name="description" content="Людмила Шестакова, практикующий психолог и гештальт-терапевт. Индивидуальные и семейные консультации в Ростове-на-Дону, Таганроге и онлайн.">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#FAF7F2">
-
-  <!-- Favicons -->
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
-
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet">
-
-  <link rel="stylesheet" href="./styles.css">
-
-  <!-- IMask for phone mask -->
-  <script src="https://unpkg.com/imask"></script>
+  <meta name="theme-color" content="#f6f3eb">
+  <link rel="canonical" href="https://psy-shestakova.ru/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Людмила Шестакова — практикующий психолог">
+  <meta property="og:description" content="Индивидуальные и семейные консультации в Ростове-на-Дону, Таганроге и онлайн. Форматы, стоимость и запись.">
+  <meta property="og:url" content="https://psy-shestakova.ru/">
+  <meta property="og:image" content="https://psy-shestakova.ru/img/hero/3.jpg">
+  <meta property="og:image:alt" content="Людмила Шестакова">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Людмила Шестакова — практикующий психолог">
+  <meta name="twitter:description" content="Психологические консультации в Ростове-на-Дону, Таганроге и онлайн.">
+  <meta name="twitter:image" content="https://psy-shestakova.ru/img/hero/3.jpg">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://psy-shestakova.ru/#website","url":"https://psy-shestakova.ru/","name":"Людмила Шестакова — психолог","inLanguage":"ru"},{"@type":"Person","@id":"https://psy-shestakova.ru/#person","name":"Людмила Анатольевна Шестакова","sameAs":["https://gestalt.ru/author/lyudasch-ya-ru/"],"jobTitle":"Практикующий психолог","url":"https://psy-shestakova.ru/","image":"https://psy-shestakova.ru/img/hero/3.jpg","knowsAbout":["Гештальт-терапия","Семейное консультирование","Психологическое консультирование"],"workLocation":[{"@type":"Place","name":"Ростов-на-Дону"},{"@type":"Place","name":"Таганрог"}]}]}
+  </script>
+  <script src="main.js?v=3" defer></script>
 </head>
-
 <body>
-
-  <!-- Lightbox: Сертификаты -->
-  <div id="lightbox" onclick="closeCert()"
-    style="display:none;position:fixed;inset:0;background:rgba(44,48,46,0.95);z-index:9998;align-items:center;justify-content:center;padding:24px;"
-    role="dialog" aria-modal="true" aria-label="Просмотр диплома">
-    <img id="lightbox-img" alt="Диплом психолога"
-      style="max-width:90vw;max-height:85vh;object-fit:contain;border-radius:4px;box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
-    <button type="button" onclick="event.stopPropagation();closeCert()"
-      style="position:absolute;top:24px;right:28px;font-size:36px;color:#FCFAF6;cursor:pointer;line-height:1;background:transparent;border:none;padding:0;"
-      aria-label="Закрыть">×</button>
-    <button type="button" onclick="event.stopPropagation();prevCert()"
-      style="position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:48px;color:#FCFAF6;cursor:pointer;user-select:none;padding:16px;background:transparent;border:none;"
-      aria-label="Предыдущий сертификат">‹</button>
-    <button type="button" onclick="event.stopPropagation();nextCert()"
-      style="position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:48px;color:#FCFAF6;cursor:pointer;user-select:none;padding:16px;background:transparent;border:none;"
-      aria-label="Следующий сертификат">›</button>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Людмила Шестакова, главная"><span class="brand-mark" aria-hidden="true">ЛШ</span><span>Людмила<br>Шестакова</span></a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню <span aria-hidden="true">☰</span></button>
+    <nav id="navigation" aria-label="Основное меню">
+      <a href="#about">Обо мне</a><a href="#requests">С чем работаю</a><a href="#services">Услуги и цены</a><a href="#education">Образование</a><a href="#contacts">Контакты</a>
+    </nav>
+    <a href="#booking" class="button header-button">Записаться <span aria-hidden="true"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
   </div>
-
-  <!-- Lightbox: Фото Кабинета -->
-  <div id="office-lightbox" onclick="closeOffice()"
-    style="display:none;position:fixed;inset:0;background:rgba(44,48,46,0.95);z-index:9999;align-items:center;justify-content:center;padding:24px;"
-    role="dialog" aria-modal="true" aria-label="Просмотр кабинета">
-    <img id="office-img" alt="Кабинет психолога"
-      style="max-width:90vw;max-height:85vh;object-fit:contain;border-radius:4px;box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
-    <button type="button" onclick="event.stopPropagation();closeOffice()"
-      style="position:absolute;top:24px;right:28px;font-size:36px;color:#FCFAF6;cursor:pointer;line-height:1;background:transparent;border:none;padding:0;"
-      aria-label="Закрыть">×</button>
-    <button type="button" onclick="event.stopPropagation();prevOffice()"
-      style="position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:48px;color:#FCFAF6;cursor:pointer;user-select:none;padding:16px;background:transparent;border:none;"
-      aria-label="Предыдущее фото">‹</button>
-    <button type="button" onclick="event.stopPropagation();nextOffice()"
-      style="position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:48px;color:#FCFAF6;cursor:pointer;user-select:none;padding:16px;background:transparent;border:none;"
-      aria-label="Следующее фото">›</button>
+</header>
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span> Практикующий психолог · Гештальт-терапевт</p>
+    <h1>Людмила<br>Шестакова<span class="period">.</span></h1>
+    <p class="hero-lead">Психологическая помощь взрослым, детям и семьям</p>
+    <p class="hero-text">Когда трудно разобраться в чувствах, отношениях или происходящих переменах, можно не оставаться с этим в одиночку. На консультациях мы вместе ищем понимание и опору, в вашем темпе.</p>
+    <div class="hero-actions"><a class="button" href="#booking">Записаться на консультацию <span aria-hidden="true"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="text-link" href="#services">Посмотреть стоимость <span aria-hidden="true">↓</span></a></div>
+    <p class="locations-line">Ростов-на-Дону <span>·</span> Таганрог <span>·</span> Онлайн</p>
   </div>
-
-  <!-- ─── NAV HEADER ─── -->
-  <nav id="nav">
-    <a href="#top" class="nav-logo">Людмила <span>Шестакова</span></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#dialogues" onclick="toggleMenu(false)">Диалоги</a></li>
-      <li><a href="#navigator" onclick="toggleMenu(false)">Состояния</a></li>
-      <li><a href="#vectors" onclick="toggleMenu(false)">Сферы</a></li>
-      <li><a href="#ethics" onclick="toggleMenu(false)">Этика</a></li>
-      <li><a href="#services" onclick="toggleMenu(false)">Услуги и кабинет</a></li>
-    </ul>
-    <div class="nav-actions">
-      <a href="#booking" class="nav-cta">Запись на прием</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Меню" onclick="toggleMenu()">
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
+  <figure class="hero-art">
+    <div class="image-frame"><img src="img/hero/3.jpg" width="853" height="1280" alt="Людмила Шестакова, психолог" fetchpriority="high"></div>
+    <figcaption><span>Людмила Шестакова</span><span>Индивидуальная и семейная практика</span></figcaption>
+  </figure>
+</section>
+<section class="intro" id="about">
+  <div class="wrap intro-grid">
+    <div class="section-label"><span>01</span> Обо мне</div>
+    <div>
+      <h2>В центре работы —<br><em>человек и его история.</em></h2>
+      <div class="intro-text"><p>Я практикующий психолог, работаю в гештальт-подходе и с семейными отношениями. В работе также использую телесно-ориентированные и арт-терапевтические методы. В профессиональном сообществе Московского Гештальт Института имею статус терапевта с 2018 года.</p><p>Мне важно уважать ваши границы и право самим принимать решения. На первой встрече мы знакомимся, обсуждаем, что вас привело, и договариваемся о формате дальнейшей работы.</p></div>
+      <a class="text-link" href="#education">Образование и профессиональная практика <span aria-hidden="true"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
     </div>
-  </nav>
-
-  <!-- ─── HERO MANIFESTO SECTION ─── -->
-  <section class="hero-manifesto" id="top">
-    <div class="manifesto-grid">
-      <div class="manifesto-left">
-        <div class="hero-badge">
-          <span>Ростов-на-Дону / Таганрог / Онлайн</span>
-          <span style="color: var(--terra-warm);">Бережное присутствие</span>
-        </div>
-
-        <h1 class="manifesto-title">
-          Людмила Шестакова
-          <span class="manifesto-title-sub">Терапия как пространство возвращения себе права быть собой</span>
-        </h1>
-
-        <div class="manifesto-essay">
-          <p>В мире, перегруженном ожиданиями, требованиями и нормами, бывает невероятно сложно услышать свой настоящий
-            голос. Моя практика — это не ремонт «сломавшихся» механизмов психики и не раздача шаблонных советов по
-            правильной жизни.</p>
-          <p class="essay-highlight">Это тихое, безопасное пространство, в котором мы бережно исследуем ваши внутренние
-            ландшафты, распутываем сценарии отношений, исцеляем телесную память и восстанавливаем вашу природную
-            целостность.</p>
-        </div>
-
-        <div class="manifesto-actions">
-          <a href="#booking" class="manifesto-btn-primary">Войти в диалог</a>
-        </div>
-      </div>
-
-      <div class="manifesto-right">
-        <div class="editorial-portrait-frame">
-          <div class="hero-slider-container">
-            <div class="hero-slides-wrapper" id="heroSlidesWrapper">
-              <div class="hero-slide active">
-                <img src="img/hero/3.jpg" alt="Людмила Шестакова — Практический психотерапевт" class="manifesto-photo" style="object-position: center 30%;">
-              </div>
-              <div class="hero-slide">
-                <img src="img/hero/1.jpg" alt="Людмила Шестакова — Гештальт-терапевт" class="manifesto-photo">
-              </div>
-              <div class="hero-slide">
-                <img src="img/hero/2.jpg" alt="Людмила Шестакова — Практикующий психолог, гештальт-терапевт" class="manifesto-photo">
-              </div>
-              <div class="hero-slide">
-                <img src="img/hero/4.jpg" alt="Людмила Шестакова — Телесно-ориентированный терапевт"
-                  class="manifesto-photo">
-              </div>
-            </div>
-
-            <!-- Controls -->
-            <button type="button" class="hero-slider-btn prev" id="heroPrevBtn"
-              aria-label="Предыдущее фото">‹</button>
-            <button type="button" class="hero-slider-btn next" id="heroNextBtn"
-              aria-label="Следующее фото">›</button>
-
-            <!-- Indicators -->
-            <div class="hero-slider-dots" id="heroSliderDots">
-              <span class="hero-dot active"></span>
-              <span class="hero-dot"></span>
-              <span class="hero-dot"></span>
-              <span class="hero-dot"></span>
-            </div>
-          </div>
-          <div class="portrait-watermark">SOVEREIGNTY</div>
-          <div class="portrait-caption">
-            <span class="caption-name">Шестакова Л. А.</span>
-            <span class="caption-title">Гештальт-терапевт, телесный терапевт</span>
-          </div>
-        </div>
-      </div>
+    <img class="about-photo" src="img/hero/4.jpg" width="853" height="1280" loading="lazy" decoding="async" alt="Портрет Людмилы Шестаковой">
+  </div>
+</section>
+<section class="wrap section" id="requests"><span id="navigator" class="legacy-anchor"></span><span id="vectors" class="legacy-anchor"></span>
+  <div class="section-label"><span>02</span> С чем можно обратиться</div>
+  <div class="section-head"><h2>Не обязательно знать,<br>с чего начать.</h2><p>Можно прийти с конкретным вопросом или ощущением, что сейчас нужна поддержка.</p></div>
+  <div class="request-list">
+    <article><span class="number">01</span><h3>Тревога, напряжение, переживания</h3><p>Страхи, эмоциональная перегрузка, сложности с отдыхом и контактом с собственными чувствами.</p></article>
+    <article><span class="number">02</span><h3>Отношения и семья</h3><p>Конфликты, дистанция в паре, сложности в общении, расставания и изменения в семье.</p></article>
+    <article><span class="number">03</span><h3>Дети и подростки</h3><p>Детские страхи, переживания подросткового возраста, трудности общения и детско-родительских отношений.</p></article>
+    <article><span class="number">04</span><h3>Кризисы и жизненные перемены</h3><p>Утрата, развод, непростой жизненный этап, поиск опоры и смысла.</p></article>
+  </div>
+  <div class="subnote"><p>Телесные симптомы важно также обсудить с врачом; психологическое консультирование не заменяет медицинскую помощь.</p><a class="text-link" href="#booking">Обсудить формат встречи <span aria-hidden="true"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+</section>
+<section class="pricing" id="services">
+  <div class="wrap section">
+    <div class="section-label"><span>03</span> Форматы и цены</div>
+    <div class="section-head"><h2>Как можно встретиться</h2><p>Индивидуальные и семейные консультации — 50 минут. Актуальные условия и свободное время уточняйте при записи.</p></div>
+    <div class="rates">
+      <article><div><h3>Индивидуальная консультация онлайн</h3><p>Видеосвязь</p></div><strong>3 500 ₽</strong><a class="rate-link" href="#booking" data-format="Онлайн" aria-label="Записаться онлайн"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <article><div><h3>Индивидуальная консультация в Ростове</h3><p>Очный прием</p></div><strong>4 000 ₽</strong><a class="rate-link" href="#booking" data-format="Очно (Ростов)" aria-label="Записаться в Ростове"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <article><div><h3>Индивидуальная консультация в Таганроге</h3><p>Очный прием</p></div><strong>3 500 ₽</strong><a class="rate-link" href="#booking" data-format="Очно (Таганрог)" aria-label="Записаться в Таганроге"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <article><div><h3>Семейная консультация</h3><p>Очно или онлайн</p></div><strong>6 000 ₽</strong><a class="rate-link" href="#booking" data-format="Семейная консультация" aria-label="Записаться на семейную консультацию"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <article><div><h3>Психологическая подготовка к родам</h3><p>Индивидуальная встреча</p></div><strong>2 000 ₽</strong><a class="rate-link" href="#booking" data-format="Подготовка к родам" aria-label="Записаться на подготовку к родам"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <article><div><h3>Супервизия для психологов</h3><p>Индивидуальная супервизия</p></div><strong>3 000 ₽</strong><a class="rate-link" href="#booking" data-format="Супервизия" aria-label="Записаться на супервизию"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
     </div>
-  </section>
-
-  <!-- ─── BLOCK 1: HONEST DIALOGUES (ABOUT ME REPLACEMENT) ─── -->
-  <section class="honest-dialogues" id="dialogues">
-    <div class="dialogues-grid">
-      <div class="dialogues-intro reveal">
-        <span class="editorial-badge">Честные диалоги о терапии</span>
-        <h2 class="dialogues-heading">4 прямых ответа <span class="serif-italic">перед вашей первой сессией</span></h2>
-        <p class="dialogues-lead">Заходить в терапию бывает тревожно. Здесь я отвечаю на вопросы, которые люди чаще
-          всего держат в себе перед тем, как переступить порог кабинета.</p>
-
-        <div class="signature-block">
-          <div class="signature-line"></div>
-          <p class="signature-text">«Бережность не означает слабость. Бережность — это способность выдерживать любую
-            вашу правду с глубоким принятием.»</p>
-          <cite class="signature-author">— Людмила Шестакова</cite>
-        </div>
-      </div>
-
-      <div class="dialogues-qa reveal">
-        <!-- Card 1 -->
-        <div class="dialogue-qa-card" onclick="toggleQA(this)">
-          <div class="qa-header">
-            <span class="qa-num">01.</span>
-            <h3 class="qa-title">С чего начинается настоящая терапия?</h3>
-            <span class="qa-icon">+</span>
-          </div>
-          <div class="qa-body">
-            <p>Она начинается с готовности увидеть себя без защитных масок и привычных ожиданий. В моем присутствии вам
-              не нужно быть «сильным», «успешным» или «удобным». Первые шаги — это просто создание безопасного моста
-              между вашими истинными чувствами и разумом, без оценок и чувства вины.</p>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="dialogue-qa-card" onclick="toggleQA(this)">
-          <div class="qa-header">
-            <span class="qa-num">02.</span>
-            <h3 class="qa-title">Почему именно гештальт-подход и работа с телом?</h3>
-            <span class="qa-icon">+</span>
-          </div>
-          <div class="qa-body">
-            <p>Человек не существует в вакууме. Мы сотканы из связей: с нашей родительской семьей, детским опытом и
-              нашими физическими реакциями. Разговоры в кресле часто бессильны, если тело продолжает кричать симптомом,
-              а семейный сценарий незаметно диктует выбор партнера. Интеграция телесной терапии и гештальт-подхода
-              позволяет распутывать узлы проблем на всех уровнях одновременно.</p>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="dialogue-qa-card" onclick="toggleQA(this)">
-          <div class="qa-header">
-            <span class="qa-num">03.</span>
-            <h3 class="qa-title">Дадите ли вы мне правильный жизненный совет?</h3>
-            <span class="qa-icon">+</span>
-          </div>
-          <div class="qa-body">
-            <p>Ни в коем случае. Готовые шаблонные советы — это нарушение профессиональной этики, лишающее вас автономии.
-              Моя задача — укрепить вашу внутреннюю опору и помочь вам увидеть скрытые ресурсы вашей собственной
-              психики. Я помогу вам понять, почему вы принимаете те или иные решения, чтобы в итоге вы могли сделать
-              свой собственный, абсолютно свободный выбор.</p>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="dialogue-qa-card" onclick="toggleQA(this)">
-          <div class="qa-header">
-            <span class="qa-num">04.</span>
-            <h3 class="qa-title">Можно ли кардинально изменить жизнь за одну встречу?</h3>
-            <span class="qa-icon">+</span>
-          </div>
-          <div class="qa-body">
-            <p>Будем честны: глубокие нейронные связи, семейные паттерны и зажимы в теле формировались годами, и
-              переписать их за 50 минут невозможно. Однако, за первую сессию мы можем точно локализовать ядро вашей
-              боли, обнаружить, куда уходит ваш жизненный ресурс, и составить бережный, экологичный маршрут для
-              устойчивых внутренних перемен.</p>
-          </div>
-        </div>
-      </div>
+    <p class="rates-note">Для детей и подростков предусмотрена скидка 500 ₽ на индивидуальные консультации. Уточните возрастные ограничения и условия встречи при записи.</p>
+  </div>
+</section>
+<section class="section wrap" id="education"><span id="ethics" class="legacy-anchor"></span>
+  <div class="section-label"><span>04</span> Образование и практика</div>
+  <div class="section-head"><h2>Профессиональная основа</h2><p>Психологическое образование, дополнительное обучение, личная терапия и супервизия.</p></div>
+  <div class="education-top"><div><h3>Подход и квалификация</h3><p>Гештальт-подход, помощь семьям, работа с кризисами, детская и перинатальная психология, телесно-ориентированные методы.</p><p><a class="text-link" href="https://gestalt.ru/author/lyudasch-ya-ru/" target="_blank" rel="noopener noreferrer">Профиль в Московском Гештальт Институте <svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p><p>Соведущая цикла семинаров МГИ <a class="text-link" href="https://gestalt.ru/seminar/tsikl-seminarov-bazovye-dvizheniya-kontakta/" target="_blank" rel="noopener noreferrer">«Базовые движения контакта»</a> в Таганроге.</p></div><div><h3>Этика работы</h3><p>Уважение к границам и конфиденциальности. Условия и ее исключения обсуждаются при начале работы.</p></div></div>
+  <div class="gallery-head"><h3>Дипломы и сертификаты</h3><div class="gallery-controls"><button type="button" id="cert-prev" aria-label="Предыдущие документы">←</button><button type="button" id="cert-next" aria-label="Следующие документы">→</button></div></div>
+  <div class="cert-gallery" id="cert-gallery" aria-label="Галерея документов" tabindex="0">
+    <a class="cert gallery-item" href="img/certificates/1.jpg" data-gallery="cert" data-caption="Высшее психологическое образование"><img src="img/certificates/1.jpg" width="2546" height="3505" loading="lazy" decoding="async" alt="Высшее психологическое образование"><span>Высшее психологическое образование</span></a>
+    <a class="cert gallery-item" href="img/certificates/2.jpg" data-gallery="cert" data-caption="Психолог-консультант (гештальт-подход)"><img src="img/certificates/2.jpg" width="1200" height="830" loading="lazy" decoding="async" alt="Психолог-консультант (гештальт-подход)"><span>Психолог-консультант (гештальт-подход)</span></a>
+    <a class="cert gallery-item" href="img/certificates/3.jpg" data-gallery="cert" data-caption="Сертификат обучения, гештальт-подход"><img src="img/certificates/3.jpg" width="2546" height="3505" loading="lazy" decoding="async" alt="Сертификат обучения, гештальт-подход"><span>Сертификат обучения, гештальт-подход</span></a>
+    <a class="cert gallery-item" href="img/certificates/4.jpg" data-gallery="cert" data-caption="Работа с травматическим опытом"><img src="img/certificates/4.jpg" width="1222" height="1682" loading="lazy" decoding="async" alt="Работа с травматическим опытом"><span>Работа с травматическим опытом</span></a>
+    <a class="cert gallery-item" href="img/certificates/5.jpg" data-gallery="cert" data-caption="Кризисы у подростков"><img src="img/certificates/5.jpg" width="1222" height="1682" loading="lazy" decoding="async" alt="Кризисы у подростков"><span>Кризисы у подростков</span></a>
+    <a class="cert gallery-item" href="img/certificates/6.jpg" data-gallery="cert" data-caption="Эмоциональный интеллект"><img src="img/certificates/6.jpg" width="1222" height="1682" loading="lazy" decoding="async" alt="Эмоциональный интеллект"><span>Эмоциональный интеллект</span></a>
+    <a class="cert gallery-item" href="img/certificates/7.jpg" data-gallery="cert" data-caption="Перинатальная психология"><img src="img/certificates/7.jpg" width="1222" height="1682" loading="lazy" decoding="async" alt="Перинатальная психология"><span>Перинатальная психология</span></a>
+    <a class="cert gallery-item" href="img/certificates/8.jpg" data-gallery="cert" data-caption="Телесно-ориентированный гештальт"><img src="img/certificates/8.jpg" width="1115" height="763" loading="lazy" decoding="async" alt="Телесно-ориентированный гештальт"><span>Телесно-ориентированный гештальт</span></a>
+    <a class="cert gallery-item" href="img/certificates/9.jpg" data-gallery="cert" data-caption="Методология преподавания"><img src="img/certificates/9.jpg" width="887" height="1280" loading="lazy" decoding="async" alt="Методология преподавания"><span>Методология преподавания</span></a>
+    <a class="cert gallery-item" href="img/certificates/10.jpg" data-gallery="cert" data-caption="Работа с детскими трудностями"><img src="img/certificates/10.jpg" width="1280" height="890" loading="lazy" decoding="async" alt="Работа с детскими трудностями"><span>Работа с детскими трудностями</span></a>
+    <a class="cert gallery-item" href="img/certificates/11.jpg" data-gallery="cert" data-caption="Кризисные состояния"><img src="img/certificates/11.jpg" width="1280" height="888" loading="lazy" decoding="async" alt="Кризисные состояния"><span>Кризисные состояния</span></a>
+  </div>
+  <p class="small">Нажмите на документ, чтобы рассмотреть его крупнее.</p>
+</section>
+<section class="office" id="contacts">
+  <div class="wrap section office-grid">
+    <div>
+      <div class="section-label"><span>05</span> Кабинеты</div>
+      <h2>Место для<br><em>личных встреч.</em></h2>
+      <div class="address"><h3>Ростов-на-Дону</h3><p>Пер. Крепостной, 131</p><a class="text-link" href="https://yandex.ru/maps/?text=Ростов-на-Дону%2C%20Крепостной%20переулок%2C%20131" target="_blank" rel="noopener noreferrer">Посмотреть на карте <svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="address"><h3>Таганрог</h3><p>Семейный психологический центр «Навстречу жизни»<br>Александровская ул., 77</p><a class="text-link" href="https://yandex.ru/maps/?text=Таганрог%2C%20Александровская%20улица%2C%2077" target="_blank" rel="noopener noreferrer">Посмотреть на карте <svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <p class="small">Точный адрес и время встречи уточняйте при записи.</p>
     </div>
-  </section>
-
-  <!-- ─── BLOCK 2: STATE NAVIGATOR (THE RESONANCE INTERACTIVE ENGINE) ─── -->
-  <section class="state-navigator" id="navigator">
-    <div class="navigator-header reveal">
-      <span class="editorial-badge">Отправная точка</span>
-      <h2 class="navigator-heading">Навигатор внутренних состояний: <span class="serif-italic">где болит сегодня?</span>
-      </h2>
-      <p class="navigator-sub">Выберите состояние, которое наиболее точно созвучно вашему текущему моменту, чтобы
-        увидеть, как именно терапия может развернуть этот вектор в сторону свободы и ресурса.</p>
+    <div class="office-photo-grid">
+      <a href="img/office/2.jpg" class="gallery-item office-main" data-gallery="office" data-caption="Фото кабинета"><img src="img/office/2.jpg" width="1280" height="1280" alt="Интерьер кабинета психолога" loading="lazy" decoding="async"></a>
+      <a href="img/office/1.jpg" class="gallery-item office-secondary" data-gallery="office" data-caption="Фото кабинета"><img src="img/office/1.jpg" width="1280" height="1280" alt="Кресло в кабинете психолога" loading="lazy" decoding="async"></a>
+      <span class="office-caption">Фотографии кабинета · нажмите для просмотра</span>
     </div>
-
-    <div class="navigator-container reveal">
-      <div class="navigator-menu">
-        <button class="nav-state-btn active" onclick="switchState('anxiety', this)">
-          <span class="state-btn-dot"></span>
-          <span class="state-btn-text">Я застреваю в тревоге и телесных симптомах</span>
-        </button>
-        <button class="nav-state-btn" onclick="switchState('family', this)">
-          <span class="state-btn-dot"></span>
-          <span class="state-btn-text">В наших отношениях растет стена холода</span>
-        </button>
-        <button class="nav-state-btn" onclick="switchState('children', this)">
-          <span class="state-btn-dot"></span>
-          <span class="state-btn-text">Я беспокоюсь о своем ребенке</span>
-        </button>
-        <button class="nav-state-btn" onclick="switchState('emptiness', this)">
-          <span class="state-btn-dot"></span>
-          <span class="state-btn-text">Я чувствую желание что-то изменить в своей жизни</span>
-        </button>
-      </div>
-
-      <div class="resonance-canvas">
-        <!-- Slide 1: Anxiety -->
-        <div class="resonance-slide active" id="slide-anxiety">
-          <div class="slide-main-content">
-            <span class="slide-badge">Тревожные состояния и психосоматика</span>
-            <h3 class="slide-title">Когда тело кричит о том, о чем молчит разум</h3>
-            <p class="slide-desc">Постоянная фоновая тревога, приступы паники, непонятные боли, мышечные зажимы в шее
-              или груди — это физические отпечатки непереработанных эмоций. Психика блокирует чувства, и телу приходится
-              брать удар на себя.</p>
-
-            <div class="slide-methodology">
-              <h4 class="methods-label">Интегральные методы работы:</h4>
-              <ul class="methods-list">
-                <li><span>Телесно-ориентированная терапия</span> — снятие блоков через глубокое дыхание и мышечный релиз
-                </li>
-                <li><span>Арт-терапия</span> — бережная визуализация и контейнирование страхов через образы</li>
-                <li><span>Когнитивно-поведенческие техники</span> — понимание триггеров тревожной системы</li>
-              </ul>
-            </div>
-
-            <button class="slide-cta-btn" onclick="selectBespokeState('тревога и телесные симптомы')">Составить запрос
-              по этому
-              состоянию →</button>
-          </div>
-        </div>
-
-        <!-- Slide 2: Family -->
-        <div class="resonance-slide" id="slide-family">
-          <div class="slide-main-content">
-            <span class="slide-badge">Семейные кризисы и отношения</span>
-            <h3 class="slide-title">Возвращение близости туда, где поселилось отчуждение</h3>
-            <p class="slide-desc">Повторяющиеся ссоры по одним и тем же сценариям, обида, отсутствие поддержки или
-              гнетущее молчание — это сигналы кризиса семейной системы. В парной терапии мы ищем не виновного, а скрытые
-              циклы взаимодействия, которые разрушают вашу связь.</p>
-
-            <div class="slide-methodology">
-              <h4 class="methods-label">Интегральные методы работы:</h4>
-              <ul class="methods-list">
-                <li><span>Гештальт-терапия семейных пар</span> — осознание потребностей и улучшение контакта в паре</li>
-                <li><span>Эмоционально-фокусированные техники</span> — восстановление безопасной эмоциональной
-                  привязанности</li>
-                <li><span>Коммуникативные сессии</span> — обучение безопасному выражению нужд и претензий</li>
-              </ul>
-            </div>
-
-            <button class="slide-cta-btn"
-              onclick="selectBespokeState('семейный кризис и охлаждение в отношениях')">Составить запрос по этому
-              состоянию →</button>
-          </div>
-        </div>
-
-        <!-- Slide 3: Children -->
-        <div class="resonance-slide" id="slide-children">
-          <div class="slide-main-content">
-            <span class="slide-badge">Детская и подростковая терапия</span>
-            <h3 class="slide-title">Бережный переводчик с языка детских симптомов</h3>
-            <p class="slide-desc">Детские страхи, энурез, агрессивные вспышки или резкое отчуждение подростка — это не
-              просто «плохое поведение». Ребенок транслирует свой внутренний дискомфорт или эмоциональное напряжение в
-              семье
-              доступными ему способами.</p>
-
-            <div class="slide-methodology">
-              <h4 class="methods-label">Интегральные методы работы:</h4>
-              <ul class="methods-list">
-                <li><span>Игровая и песочная арт-терапия</span> — экологичное проживание страхов через игру</li>
-                <li><span>Консультирование детско-родительских пар</span> — настройка теплого родительского контакта
-                </li>
-                <li><span>Подростковое сопровождение</span> — мягкая поддержка в период кризиса самоопределения</li>
-              </ul>
-            </div>
-
-            <button class="slide-cta-btn"
-              onclick="selectBespokeState('отношения с ребенком и беспокойство за его будущее')">Составить запрос
-              по этому состоянию →</button>
-          </div>
-        </div>
-
-        <!-- Slide 4: Emptiness -->
-        <div class="resonance-slide" id="slide-emptiness">
-          <div class="slide-main-content">
-            <span class="slide-badge">Личностные кризисы и травмы</span>
-            <h3 class="slide-title">Сборка себя по частям после жизненных штормов</h3>
-            <p class="slide-desc">Переживание утраты, развода, внезапного кризиса или гнетущее ощущение «я живу не своей
-              жизнью» часто погружают в глубокую апатию. Это время, когда старые опоры рухнули, а новые еще не проросли.
-            </p>
-
-            <div class="slide-methodology">
-              <h4 class="methods-label">Интегральные методы работы:</h4>
-              <ul class="methods-list">
-                <li><span>Кризисная терапия и работа с травмой</span> — бережная переработка травматических событий</li>
-                <li><span>Экзистенциально-гуманистический подход</span> — поиск новых внутренних ориентиров</li>
-                <li><span>Ресурсные арт-практики</span> — нахождение зон внутренней устойчивости и опор</li>
-              </ul>
-            </div>
-
-            <button class="slide-cta-btn" onclick="selectBespokeState('чувство пустоты и жизненный кризис')">Составить
-              запрос по этому
-              состоянию →</button>
-          </div>
-        </div>
-      </div>
+  </div>
+</section>
+<section class="wrap section faq" id="faq"><span id="dialogues" class="legacy-anchor"></span>
+  <div><div class="section-label"><span>06</span> Вопросы</div><h2>Перед первой встречей</h2><p>Немного о том, как начинается работа.</p></div>
+  <div class="faq-list">
+    <details><summary>Нужно ли заранее готовить запрос?</summary><p>Нет, достаточно рассказать о том, что сейчас беспокоит. На первой встрече можно вместе понять, чего вы ждете от консультаций.</p></details>
+    <details><summary>Как проходит онлайн-консультация?</summary><p>Мы договариваемся о времени и видеосвязи. Желательно выбрать спокойное место, где вас не будут отвлекать.</p></details>
+    <details><summary>Можно ли обратиться с ребенком или подростком?</summary><p>Да, в практике есть детское и подростковое консультирование. Возраст ребенка, участие родителей и условия согласия лучше обсудить заранее.</p></details>
+    <details><summary>Как выбрать индивидуальную или семейную встречу?</summary><p>Если пока сложно определиться, напишите мне. Мы обсудим вашу ситуацию и подходящий формат.</p></details>
+    <details><summary>Сколько встреч может понадобиться?</summary><p>Это зависит от запроса и ваших целей. Продолжительность и частоту встреч обсуждаем вместе; заранее гарантировать результат или количество сессий невозможно.</p></details>
+  </div>
+</section>
+<section class="booking" id="booking">
+  <div class="wrap section booking-grid">
+    <div><div class="section-label"><span>07</span> Запись</div><h2>Давайте<br><em>познакомимся.</em></h2><p>Напишите удобным способом, чтобы договориться о встрече. Можно просто указать желаемый формат, личные подробности не нужны для записи.</p></div>
+    <div class="contact-card">
+      <h3>Связаться с Людмилой</h3>
+      <label for="format">Формат консультации (по желанию)</label>
+      <select id="format"><option value="">Пока не знаю</option><option>Онлайн</option><option>Очно (Ростов)</option><option>Очно (Таганрог)</option><option>Семейная консультация</option><option>Подготовка к родам</option><option>Супервизия</option></select>
+      <a class="button contact-primary" id="email-book" href="mailto:lyudasch@ya.ru?subject=Запись%20на%20консультацию">Написать на почту <span aria-hidden="true"><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      <p class="small">Откроется ваше почтовое приложение с черновиком письма. Письмо отправляете вы сами.</p>
+      <div class="messengers"><a href="https://t.me/lunalyuda" rel="noopener noreferrer" target="_blank">Telegram <span><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://max.ru/u/f9LHodD0cOJ3_NBobIate1l6VrKz_eg_pCTwjEU_m9L823fLHxVmrrlpBHs" rel="noopener noreferrer" target="_blank">MAX <span><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://wa.me/79188593637" rel="noopener noreferrer" target="_blank">WhatsApp <span><svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+      <div class="contact-lines"><a class="email" href="mailto:lyudasch@ya.ru">lyudasch@ya.ru</a><a class="email" href="tel:+79188593637">+7 (918) 859-36-37</a></div>
+      <p class="small"><a href="privacy.html">Информация о конфиденциальности</a></p>
     </div>
-  </section>
-
-  <!-- ─── BLOCK 3: VECTORS OF PRACTICE (SPECIALIZATIONS SHOWCASE) ─── -->
-  <section class="vectors-practice" id="vectors">
-    <div class="vectors-header reveal">
-      <span class="editorial-badge">Сферы практики</span>
-      <h2 class="vectors-heading">3 Вектора профессиональной помощи: <span class="serif-italic">целостный охват</span>
-      </h2>
-      <p class="vectors-sub">Вся моя терапевтическая и практическая работа структурирована по трем фундаментальным
-        направлениям для точного терапевтического воздействия.</p>
-    </div>
-
-    <div class="vectors-catalog">
-      <!-- Vector 1 -->
-      <div class="vector-card reveal">
-        <div class="vector-visual-col">
-          <span class="vector-number">I.</span>
-          <div class="vector-line"></div>
-        </div>
-        <div class="vector-content-col">
-          <span class="vector-tag">Индивидуальность</span>
-          <h3 class="vector-title">Личность и внутренний баланс</h3>
-          <p class="vector-description">Глубокая терапевтическая работа с запросами личного характера: выход из
-            депрессивных фаз, проработка навязчивых страхов, обретение самоценности и восстановление после острых
-            кризисных событий.</p>
-          <ul class="vector-specs">
-            <li onclick="selectBespokeState('Индивидуальная терапия', true)">Индивидуальная терапия взрослых</li>
-            <li onclick="selectBespokeState('Практическая психотерапия', true)">Психотерапевтическая помощь</li>
-            <li onclick="selectBespokeState('Кризисы и травмы', true)">Сопровождение в кризисах, при утрате и травмах
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Vector 2 -->
-      <div class="vector-card reveal">
-        <div class="vector-visual-col">
-          <span class="vector-number">II.</span>
-          <div class="vector-line"></div>
-        </div>
-        <div class="vector-content-col">
-          <span class="vector-tag">Отношения</span>
-          <h3 class="vector-title">Связи, поколения и семейные отношения</h3>
-          <p class="vector-description">Оздоровление отношений внутри семьи: бережная медиация конфликтов супругов,
-            гармонизация детско-родительского контакта и помощь подросткам в обретении своего голоса без разрушения
-            связей.</p>
-          <ul class="vector-specs">
-            <li onclick="selectBespokeState('Семейная терапия', true)">Гештальт-подход в консультировании супругов</li>
-            <li onclick="selectBespokeState('Работа с детско-родительскими парами', true)">Консультирование
-              детско-родительских пар</li>
-            <li onclick="selectBespokeState('Работа с детьми и подростками', true)">Терапия детей и психологическая
-              помощь
-              подросткам</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Vector 3 -->
-      <div class="vector-card reveal">
-        <div class="vector-visual-col">
-          <span class="vector-number">III.</span>
-          <div class="vector-line"></div>
-        </div>
-        <div class="vector-content-col">
-          <span class="vector-tag">Интеграция</span>
-          <h3 class="vector-title">Язык тела и свобода творчества</h3>
-          <p class="vector-description">Мягкие телесные и проективные методы работы, когда ум сопротивляется или слов недостаточно для выражения переживаний. Психосоматика, снятие мышечных зажимов, а также бережная психологическая подготовка к естественным родам.</p>
-          <ul class="vector-specs">
-            <li onclick="selectBespokeState('Телесно-ориентированная терапия и психосоматика', true)">Телесно-ориентированная психотерапия</li>
-            <li onclick="selectBespokeState('Арт-терапия', true)">Методы профессиональной Арт-терапии</li>
-            <li onclick="selectBespokeState('Телесно-ориентированная терапия', true)">Снятие мышечных зажимов и напряжения</li>
-            <li onclick="selectBespokeState('Подготовка к родам', true)">Подготовка к родам: дыхание, позы, голос, естественное обезболивание</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── BLOCK 4: STANDARDS & CERTIFICATE VAULT ─── -->
-  <section class="standards-vault" id="ethics">
-    <div class="standards-grid">
-      <div class="standards-left reveal">
-        <span class="editorial-badge">Кодекс надежности</span>
-        <h2 class="standards-title">Профессиональная этика и <span class="serif-italic">стандарты безопасности</span></h2>
-        <p class="standards-lead">Кабинет психотерапевта — это территория абсолютной психологической безопасности и доверия. Качество
-          моей помощи держится на трех незыблемых профессиональных столпах:</p>
-
-        <div class="pillar-row">
-          <div class="pillar-icon">✓</div>
-          <div class="pillar-details">
-            <h4 class="pillar-title">Фундаментальный академический базис</h4>
-            <p class="pillar-text">Высшее психологическое образование и многолетняя переподготовка в
-              практических методах. Никаких эзотерических и сомнительных околонаучных теорий.</p>
-          </div>
-        </div>
-
-        <div class="pillar-row">
-          <div class="pillar-icon">✓</div>
-          <div class="pillar-details">
-            <h4 class="pillar-title">Регулярная супервизорская гигиена</h4>
-            <p class="pillar-text">Обязательное условие безопасной практики. Я регулярно прохожу личную психотерапию,
-              супервизии в профессиональных сообществах и состою в балинтовских группах.</p>
-          </div>
-        </div>
-
-        <div class="pillar-row">
-          <div class="pillar-icon">✓</div>
-          <div class="pillar-details">
-            <h4 class="pillar-title">Абсолютная конфиденциальность</h4>
-            <p class="pillar-text">Строгий этический кодекс. Любые детали вашей истории, факт обращения и ваши
-              переживания никогда не покинут пределы нашего терапевтического диалога.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="standards-right reveal">
-        <div class="diplomas-drawer-container">
-          <div class="drawer-header">
-            <h3 class="drawer-heading">Хранилище дипломов и квалификаций</h3>
-            <p class="drawer-subtitle">Официальные свидетельства профессиональной компетентности</p>
-          </div>
-
-          <div class="certs-catalog-flex" id="certsCarousel">
-            <!-- Cert 1 -->
-            <div class="cert-item-card" onclick="openCert(0)">
-              <img src="img/certificates/1.jpg" alt="Диплом о высшем образовании" class="cert-img-box">
-              <div class="cert-label">Высшее психологическое образование</div>
-            </div>
-
-            <!-- Cert 2 -->
-            <div class="cert-item-card" onclick="openCert(1)">
-              <img src="img/certificates/2.jpg" alt="Диплом о переподготовке Гештальт" class="cert-img-box">
-              <div class="cert-label">Психолог-консультант (Гештальт)</div>
-            </div>
-
-            <!-- Cert 3 -->
-            <div class="cert-item-card" onclick="openCert(2)">
-              <img src="img/certificates/3.jpg" alt="Сертификат МГИ работа с НПП" class="cert-img-box">
-              <div class="cert-label">Гештальт-подход при НПП</div>
-            </div>
-
-            <!-- Cert 4 -->
-            <div class="cert-item-card" onclick="openCert(3)">
-              <img src="img/certificates/4.jpg" alt="Работа с травматическим опытом" class="cert-img-box">
-              <div class="cert-label">Травмы и кризисы</div>
-            </div>
-
-            <!-- Cert 5 -->
-            <div class="cert-item-card" onclick="openCert(4)">
-              <img src="img/certificates/5.jpg" alt="Работа с кризисами у подростков" class="cert-img-box">
-              <div class="cert-label">Кризисы у подростков</div>
-            </div>
-
-            <!-- Cert 6 -->
-            <div class="cert-item-card" onclick="openCert(5)">
-              <img src="img/certificates/6.jpg" alt="Эмоциональный интеллект" class="cert-img-box">
-              <div class="cert-label">Развитие эмоц. интеллекта</div>
-            </div>
-
-            <!-- Cert 7 -->
-            <div class="cert-item-card" onclick="openCert(6)">
-              <img src="img/certificates/7.jpg" alt="Перинатальная психология" class="cert-img-box">
-              <div class="cert-label">Перинатальная психология</div>
-            </div>
-
-            <!-- Cert 8 -->
-            <div class="cert-item-card" onclick="openCert(7)">
-              <img src="img/certificates/8.jpg" alt="Телесно-ориентированный Гештальт" class="cert-img-box">
-              <div class="cert-label">Телесный Гештальт</div>
-            </div>
-
-            <!-- Cert 9 -->
-            <div class="cert-item-card" onclick="openCert(8)">
-              <img src="img/certificates/9.jpg" alt="Европейская методология преподавания" class="cert-img-box">
-              <div class="cert-label">Методология (Европа)</div>
-            </div>
-
-            <!-- Cert 10 -->
-            <div class="cert-item-card" onclick="openCert(9)">
-              <img src="img/certificates/10.jpg" alt="Психокоррекция детских проблем" class="cert-img-box">
-              <div class="cert-label">Детская психотерапия</div>
-            </div>
-
-            <!-- Cert 11 -->
-            <div class="cert-item-card" onclick="openCert(10)">
-              <img src="img/certificates/11.jpg" alt="Коррекция кризисных состояний" class="cert-img-box">
-              <div class="cert-label">Стрессы и кризисы</div>
-            </div>
-          </div>
-
-          <div class="drawer-navigation">
-            <button class="drawer-btn prev" id="certPrevBtn" aria-label="Назад">‹</button>
-            <button class="drawer-btn next" id="certNextBtn" aria-label="Вперед">›</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── BLOCK 5: PRICE LEDGER & SANCTUARY CABINET ─── -->
-  <section class="services-cabinet" id="services">
-    <div class="services-grid">
-      <!-- Left side: Tariff Ledger -->
-      <div class="ledger-column reveal">
-        <span class="editorial-badge">Форматы и цены</span>
-        <h2 class="ledger-heading">Терапевтическое меню</h2>
-        <p class="ledger-desc">Каждая индивидуальная или семейная встреча длится ровно 50 минут. Это общепринятый стандарт терапевтического часа. Для студентов базовых программ МГИ часы личной терапии учитываются в зачетку.</p>
-
-        <div class="price-ledger">
-          <!-- Item 1 -->
-          <div class="ledger-item">
-            <div class="ledger-top-row" onclick="toggleLedger(this)">
-              <span class="ledger-icon">+</span>
-              <span class="ledger-title">Индивидуальная онлайн-консультация</span>
-              <span class="ledger-dots"></span>
-              <span class="ledger-cost">3 500 ₽</span>
-            </div>
-            <div class="ledger-details">
-              <p class="ledger-sub-text">Видеосвязь (Zoom / Telegram / Яндекс.Телемост) из любой точки мира. Полностью равноценна личному приему.<br><span style="color: var(--terra-warm); font-weight: 600;">—500 ₽ для детей и подростков.</span></p>
-              <button class="ledger-book-btn"
-                onclick="event.stopPropagation(); selectBespokeState('Индивидуальная онлайн-консультация', true)">Запросить онлайн-сессию</button>
-            </div>
-          </div>
-
-          <!-- Item 2 -->
-          <div class="ledger-item">
-            <div class="ledger-top-row" onclick="toggleLedger(this)">
-              <span class="ledger-icon">+</span>
-              <span class="ledger-title">Личный очный прием в Ростове-на-Дону</span>
-              <span class="ledger-dots"></span>
-              <span class="ledger-cost">4 000 ₽</span>
-            </div>
-            <div class="ledger-details">
-              <p class="ledger-sub-text">Консультация в приватном кабинете в самом центре города (пер. Крепостной, д. 131).<br><span style="color: var(--terra-warm); font-weight: 600;">—500 ₽ для детей и подростков.</span></p>
-              <button class="ledger-book-btn"
-                onclick="event.stopPropagation(); selectBespokeState('Очная сессия в кабинете в Ростове', true)">Запросить прием в Ростове</button>
-            </div>
-          </div>
-
-          <!-- Item 2b -->
-          <div class="ledger-item">
-            <div class="ledger-top-row" onclick="toggleLedger(this)">
-              <span class="ledger-icon">+</span>
-              <span class="ledger-title">Личный очный прием в Таганроге</span>
-              <span class="ledger-dots"></span>
-              <span class="ledger-cost">3 500 ₽</span>
-            </div>
-            <div class="ledger-details">
-              <p class="ledger-sub-text">Прием в Семейном психологическом центре «Навстречу жизни» по адресу: Александровская ул., 77.<br><span style="color: var(--terra-warm); font-weight: 600;">—500 ₽ для детей и подростков.</span></p>
-              <button class="ledger-book-btn"
-                onclick="event.stopPropagation(); selectBespokeState('Очная сессия в центре в Таганроге', true)">Запросить прием в Таганроге</button>
-            </div>
-          </div>
-
-          <!-- Item 3 -->
-          <div class="ledger-item">
-            <div class="ledger-top-row" onclick="toggleLedger(this)">
-              <span class="ledger-icon">+</span>
-              <span class="ledger-title">Семейная сессия (очно/онлайн)</span>
-              <span class="ledger-dots"></span>
-              <span class="ledger-cost">6 000 ₽</span>
-            </div>
-            <div class="ledger-details">
-              <p class="ledger-sub-text">Парная сессия для супругов или детско-родительской пары. Глубокий разбор семейных сценариев и способов контакта.</p>
-              <button class="ledger-book-btn" onclick="event.stopPropagation(); selectBespokeState('Семейная консультация', true)">Запросить семейный формат</button>
-            </div>
-          </div>
-
-          <!-- Item 4 -->
-          <div class="ledger-item">
-            <div class="ledger-top-row" onclick="toggleLedger(this)">
-              <span class="ledger-icon">+</span>
-              <span class="ledger-title">Психологическая подготовка к родам</span>
-              <span class="ledger-dots"></span>
-              <span class="ledger-cost">2 000 ₽</span>
-            </div>
-            <div class="ledger-details">
-              <p class="ledger-sub-text">Бережная индивидуальная психологическая и телесная подготовка к родам (дыхание, позы, голос, естественные методы обезболивания).</p>
-              <button class="ledger-book-btn"
-                onclick="event.stopPropagation(); selectBespokeState('Подготовка к родам', true)">Запросить подготовку к родам</button>
-            </div>
-          </div>
-
-          <!-- Item 5 -->
-          <div class="ledger-item">
-            <div class="ledger-top-row" onclick="toggleLedger(this)">
-              <span class="ledger-icon">+</span>
-              <span class="ledger-title">Супервизия для психологов</span>
-              <span class="ledger-dots"></span>
-              <span class="ledger-cost">3 000 ₽</span>
-            </div>
-            <div class="ledger-details">
-              <p class="ledger-sub-text">Индивидуальная супервизия для практикующих специалистов. Для студентов МГИ (Московский Гештальт Институт) — часы сертифицируются в зачетку.</p>
-              <button class="ledger-book-btn"
-                onclick="event.stopPropagation(); selectBespokeState('Супервизия для психологов', true)">Запросить супервизию</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right side: Sanctuary Cabinet Preview -->
-      <div class="sanctuary-column reveal">
-        <span class="editorial-badge">Пространства приема</span>
-        <h2 class="sanctuary-title">Где проходят <span class="serif-italic">наши очные встречи</span></h2>
-        <p class="sanctuary-lead">Для очной работы созданы бережные условия в двух городах, чтобы каждая встреча
-          проходила в обстановке безопасности, конфиденциальности и психологического комфорта.</p>
-
-        <div class="sanctuary-locations">
-          <div class="sanctuary-location-item">
-            <h4>📍 г. Ростов-на-Дону</h4>
-            <p>Уютный приватный кабинет по адресу: <strong>переулок Крепостной, д. 131</strong>. Качественная звукоизоляция, анатомические кресла, мягкий свет и натуральный чай для заземления.</p>
-          </div>
-
-          <div class="sanctuary-location-item">
-            <h4>📍 г. Таганрог</h4>
-            <p>Очный прием в <strong>Семейном психологическом центре «Навстречу жизни»</strong> (Александровская ул.,
-              77). Специализированное пространство для индивидуальной и семейной терапии с теплой, поддерживающей
-              атмосферой.</p>
-          </div>
-        </div>
-
-        <button class="view-gallery-btn" onclick="openOfficeGallery()">📷 Открыть фотогалерею кабинета</button>
-
-        <div class="sanctuary-mini-frame">
-          <img src="img/office/1.jpg" alt="Кабинет очного приема" onclick="openOfficeGallery()">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── BLOCK 6: DYNAMIC CONVERSATIONAL BOOKING LOUNGE ─── -->
-  <section class="booking-lounge-section" id="booking">
-    <div class="booking-grid">
-      <div class="booking-intro reveal">
-        <span class="editorial-badge">Запрос на изменения</span>
-        <h2 class="booking-heading">Сделать первый <span class="serif-italic">самый важный шаг</span></h2>
-        <p class="booking-lead">Заполнение этой формы — это не подписание контракта, а просто бережный способ сказать «я
-          готов начать». Расскажите мне о себе в форме справа, и я свяжусь с вами в течение 24 часов.</p>
-
-        <div class="booking-alternative-contacts">
-          <p class="contacts-title">Предпочитаете написать напрямую?</p>
-          <div class="direct-links">
-            <a href="https://max.ru/u/f9LHodD0cOJ3_NBobIate1l6VrKz_eg_pCTwjEU_m9L823fLHxVmrrlpBHs" target="_blank" rel="noopener noreferrer"
-              class="direct-contact-btn telegram">
-              <span>MAX</span>
-            </a>
-            <a href="https://t.me/lunalyuda" target="_blank" rel="noopener noreferrer"
-              class="direct-contact-btn telegram">
-              <span>Telegram: @lunalyuda</span>
-            </a>
-            <a href="https://wa.me/79188593637" target="_blank" rel="noopener noreferrer"
-              class="direct-contact-btn whatsapp">
-              <span>WhatsApp: +7 (918) 859-36-37</span>
-            </a>
-          </div>
-          <div class="direct-email-address">
-            <span>Электронная почта:</span>
-            <a href="mailto:lyudasch@ya.ru" class="email-link">lyudasch@ya.ru</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="booking-form-wrapper reveal">
-        <div class="conversational-card">
-          <h3 class="conversational-heading">Собрать терапевтический запрос</h3>
-
-          <!-- Honeypot spam trap -->
-          <div class="hp-field" aria-hidden="true" style="display: none; position: absolute; left: -9999px;">
-            <label for="f-hp-website">Website field (leave blank)</label>
-            <input type="text" id="f-hp-website" tabindex="-1" autocomplete="off">
-          </div>
-
-          <form id="leadForm" class="conversational-form">
-            <div class="conversational-sentence">
-              Здравствуйте, меня зовут
-              <span class="inline-input-wrapper name-wrapper">
-                <input type="text" id="f-name" class="inline-input" placeholder="ваше имя" autocomplete="name" required>
-              </span><span class="punct">.</span>
-              Я бы хотел(а) записаться к вам на
-              <span class="inline-input-wrapper select-wrapper">
-                <select id="f-format" class="inline-select" required>
-                  <option value="" disabled selected>выберите формат встречи</option>
-                  <option value="Онлайн">индивидуальную онлайн-сессию</option>
-                  <option value="Очно (Ростов)">очную сессию в кабинете в Ростове</option>
-                  <option value="Очно (Таганрог)">очную сессию в центре в Таганроге</option>
-                  <option value="Семейная">семейную консультацию</option>
-                  <option value="Подготовка к родам">подготовку к родам</option>
-                  <option value="Супервизия">супервизию для психологов</option>
-                  <option value="Пока не знаю">пока не знаю формат встречи</option>
-                </select>
-              </span>
-              с запросом, который меня сейчас больше всего беспокоит:
-              <span class="inline-input-wrapper message-wrapper">
-                <input type="text" id="f-message" class="inline-input text-msg"
-                  placeholder="тема или ваше состояние кратко..." autocomplete="off">
-              </span><span class="punct">.</span>
-              Пожалуйста, свяжитесь со мной по номеру телефона
-              <span class="inline-input-wrapper phone-wrapper">
-                <input type="tel" id="f-phone" class="inline-input phone-field" placeholder="+7 (___) ___-__-__"
-                  autocomplete="tel" required>
-              </span><span class="punct">.</span>
-            </div>
-
-            <div class="conversational-privacy-checkbox" style="margin-bottom: 20px; display: flex; align-items: flex-start; gap: 10px;">
-              <input type="checkbox" id="f-consent" required style="margin-top: 4px; cursor: pointer;">
-              <label for="f-consent" style="font-size: 13px; color: var(--ink-medium); line-height: 1.5; cursor: pointer;">
-                Я даю согласие на обработку моих персональных данных в соответствии с <a href="privacy.html" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Политикой конфиденциальности</a>. Ваши контакты не будут переданы третьим лицам.
-              </label>
-            </div>
-
-            <div class="form-bottom-row">
-              <button type="submit" class="btn-submit" id="btnSubmit">Отправить запрос терапевту →</button>
-              <div id="formFeedback" class="form-feedback-message"></div>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── FOOTER ─── -->
-  <footer>
-    <div class="footer-top">
-      <a href="#top" class="footer-logo">Людмила <span>Шестакова</span></a>
-      <div class="footer-nav">
-        <a href="#dialogues">Диалоги</a>
-        <a href="#navigator">Состояния</a>
-        <a href="#vectors">Векторы</a>
-        <a href="#ethics">Этика</a>
-        <a href="#services">Цены</a>
-        <a href="privacy.html">Политика</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-copy">© 2026 Людмила Шестакова · Практикующий психолог. Все права защищены.</div>
-      <div class="footer-dev">Разработка — <a href="https://t.me/du1brov" target="_blank" rel="noopener">@du1brov</a></div>
-    </div>
-  </footer>
-
-  <script src="./main.js?v=2" defer></script>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">ЛШ</span><span>Людмила<br>Шестакова</span></a><p>© 2026 Людмила Шестакова<br>Практикующий психолог</p><a href="privacy.html">Конфиденциальность</a><a href="https://t.me/du1brov" target="_blank" rel="noopener noreferrer">Разработка сайта <svg class="arrow-up" aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></footer>
+<dialog id="gallery-dialog" aria-label="Просмотр фотографии"><button class="dialog-close" type="button" aria-label="Закрыть">×</button><button class="dialog-prev" type="button" aria-label="Предыдущая фотография">←</button><figure><img id="dialog-image" alt=""><figcaption id="dialog-caption"></figcaption></figure><button class="dialog-next" type="button" aria-label="Следующая фотография">→</button></dialog>
 </body>
-
 </html>

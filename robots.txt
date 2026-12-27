@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://psy-shestakova.ru/sitemap.xml
